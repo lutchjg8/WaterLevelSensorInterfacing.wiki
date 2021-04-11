@@ -17,6 +17,7 @@ Water Flow Sensor- The water flow sensor was unique because it works as a hall e
 Samples of code are provided to show how the sensors were interfaced with the Arduino to use their outputs to determine water level and flow. One thing to note is the water level sensor used an analog signal because we wanted to be able to look at the different output values to determine thresholds. The water flow uses a digital pin because we want to determine the pulses that are generated from the sensor and this can be done using a digital signal. 
 
 **Accuracy**
+
 As stated before, the goal was to run tests and see how accurate these sensors can be. 
 
 **Demos**
