@@ -20,6 +20,10 @@ Samples of code are provided to show how the sensors were interfaced with the Ar
 
 As stated before, the goal was to run tests and see how accurate these sensors can be. 
 
+I tested the accuracy of the flow sensor by using the total amount of water as a measurement. Using the equation litres = Q*time_elapsed/60, where Q is the flow rate and the time elapsed is in seconds. Now, since I was conducting these tests by hand the flow rate definitely varied, so I took an average of the flow rate values recorded over the total time and used this as the "steady" flow rate. In the video below, I poured 250 mL through the sensor and the average flow rate was calculated as 0.4116 L/min and the total time elapsed was about 30 seconds. So, multiplying these values together and dividing by 60, the total amount of water calculated by the sensor was about 0.206 L or 206 mL. Since I was pouring by hand I thought this would be the best way to test the accuracy and the calculated value was actually not too far off from the actual amount of water, so with a more steady flow rate, I think this sensor can be fairly accurate to determine the flow rate and amount of water passed through the sensor.
+
+The water level sensor was highly sensitive and difficult to determine the exact values for where the water would be at on the sensor. 
+
 **Demos**
 
 Here are two links showing experiments with each of the sensors
