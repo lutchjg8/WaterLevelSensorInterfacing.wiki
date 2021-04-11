@@ -18,3 +18,11 @@ Samples of code are provided to show how the sensors were interfaced with the Ar
 
 **Accuracy**
 As stated before, the goal was to run tests and see how accurate these sensors can be. 
+
+**Demos**
+
+Here are two links showing experiments with each of the sensors
+
+https://youtu.be/fFlHe_DR0ks
+
+https://youtu.be/hbNOESGPW2k
